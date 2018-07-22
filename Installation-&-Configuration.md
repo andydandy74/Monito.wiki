@@ -1,14 +1,16 @@
 ## Installation
 ### Dynamo 1.3.x
-A complied version of DynaMonito for Dynamo 1.3.x will be available on this repository soon in the Releases section.
+A compiled version of DynaMonito for Dynamo 1.3.x will be available on this repository soon in the Releases section.
 ### Dynamo 2.x
 DynaMonito for Dynamo 2.x will be available via Dynamo's package manager soon.
 ## Configuration
 Edit ```Monito.dll.config``` in a text editor in order to customize the view extension.
-* Set ```EnableXXX``` to anything but ```1``` in order to disable tool ```XXX```.
+* Set ```Enable{TOOL_NAME}``` to anything but ```1``` in order to disable tool ```{TOOL_NAME}```.
 * Set ```MyGraphsDirectoryPaths``` to any directory paths that you want to have access to in the menu. Use a semicolon (```;```) as a delimiter.
 * Set ```MyTemplatesDirectoryPath``` to the path of your template directory.
-###Location of Monito.dll.config
+
+### Location of Monito.dll.config
+
 | Flavour of DynaMonito | Location |
 | --- | --- |
 | DynaMonito for Dynamo 1.3.x | C:\Program Files\Dynamo\Dynamo Core\1.3 |
