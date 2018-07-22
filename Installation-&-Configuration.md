@@ -6,7 +6,7 @@ DynaMonito for Dynamo 2.x will be available via Dynamo's package manager soon.
 ## Configuration
 Edit ```Monito.dll.config``` in a text editor in order to customize the view extension.
 * Set ```Enable{TOOL_NAME}``` to anything but ```1``` in order to disable tool ```{TOOL_NAME}```.
-* Set ```MyGraphsDirectoryPaths``` to any directory paths that you want to have access to in the menu. Use a semicolon (```;```) as a delimiter.
+* Set ```MyGraphsDirectoryPaths``` to any directory paths that you want to have access to in the menu. Use a semicolon (```;```) as a delimiter if you have multiple graph directories.
 * Set ```MyTemplatesDirectoryPath``` to the path of your template directory.
 
 ### Location of Monito.dll.config
