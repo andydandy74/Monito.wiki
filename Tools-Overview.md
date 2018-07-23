@@ -11,14 +11,31 @@
 * The ```Fix Groupings``` button will assign all elements that overlap with a group to that group.
 
 ![](https://raw.githubusercontent.com/andydandy74/Monito/master/documentation/FindAndFixUngrouped.gif)
+
 ## Isolate in Geometry Preview
+* Provides buttons for quickly isolating nodes in geometry preview and resetting the geometry preview
 
 ![](https://raw.githubusercontent.com/andydandy74/Monito/master/documentation/IsolateInGeometryPreview.gif)
+
 ## Manage Dynamo Player Inputs
 (In Dynamo 2.x: Manage Dynamo Player Inputs and Outputs)
+* Provides a quick overview of all the nodes in the current workspace that are configured as Dynamo Player inputs (2.x: and outputs)
+* Buttons for assigning and resetting Dynamo Player inputs (2.x: and outputs)
+
 ## My Graphs
-(quick access to graph directories)
+* Provides quick access to any *.dyn files stored in any of your graph directories (or subdirectories). 
+* Directory paths are defined in the config file.
+
 ## New Workspace from Template
+* Use any *.dyn file as a template for new graphs.
+* Collect all template files in one directory.
+* The template directory path is defined in the config file.
+
 ## Package Directories
+* Provides quick access to the package directories set in Dynamo's settings file.
+
 ## Search in Workspace
+* A tool that allows searching for nodes, text notes and groups in the current workspace.
+* Define the search scope to get more precise results.
+
 ![](https://raw.githubusercontent.com/andydandy74/Monito/master/documentation/SearchInWorkspace.gif)
