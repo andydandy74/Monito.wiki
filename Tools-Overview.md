@@ -22,14 +22,20 @@
 * Provides a quick overview of all the nodes in the current workspace that are configured as Dynamo Player inputs (2.x: and outputs)
 * Buttons for assigning and resetting Dynamo Player inputs (2.x: and outputs)
 
+![](https://raw.githubusercontent.com/andydandy74/Monito/master/documentation/ManagePlayerInputs.gif)
+
 ## My Graphs
 * Provides quick access to any *.dyn files stored in any of your graph directories (or subdirectories). 
 * Directory paths are defined in the config file.
+
+![](https://raw.githubusercontent.com/andydandy74/Monito/master/documentation/MyGraphs.gif)
 
 ## New Workspace from Template
 * Use any *.dyn file as a template for new graphs.
 * Collect all template files in one directory.
 * The template directory path is defined in the config file.
+
+![](https://raw.githubusercontent.com/andydandy74/Monito/master/documentation/NewWorkspaceFromTemplate.gif)
 
 ## Package Directories
 * Provides quick access to the package directories set in Dynamo's settings file.
