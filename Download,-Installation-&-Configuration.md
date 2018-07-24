@@ -15,5 +15,5 @@ Edit ```Monito.dll.config``` in a text editor in order to customize the view ext
 | Flavour of DynaMonito | Location |
 | --- | --- |
 | DynaMonito for Dynamo 1.3.x | C:\Program Files\Dynamo\Dynamo Core\1.3 |
-| DynaMonito for Dynamo 2.x (from Package Manager)| {YOUR_PACKAGE_DIRECTORY}\DynaMonito\bin |
+| DynaMonito for Dynamo 2.x (from Package Manager)| {YOUR_PACKAGE_DIRECTORY}\DynaMonito\extra |
 | DynaMonito for Dynamo 2.x (built from source)| C:\Program Files\Dynamo\Dynamo Core\2 |
