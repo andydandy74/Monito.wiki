@@ -1,6 +1,7 @@
 ## Installation
 ### Dynamo 1.3.x
-A compiled version of DynaMonito for Dynamo 1.3.x will be available on this repository soon in the Releases section.
+* Compiled versions of DynaMonito for Dynamo 1.3.x are available for download in the [Releases section](https://github.com/andydandy74/Monito/releases) of this repository. 
+* Download, unzip and follow the installation instructions included in the zip file.
 ### Dynamo 2.x
 DynaMonito for Dynamo 2.x will be available via Dynamo's package manager soon.
 ## Configuration
