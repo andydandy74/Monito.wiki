@@ -4,13 +4,13 @@
 ## DynaMonito for Dynamo 2.x
 (Available via Dynamo's Package manager)
 
-### 2.1.0
-First release on Package Manager
-
 ### 2.1.1 (Not yet released)
 - Added icon
 - Exposed search settings in config file
 - Fixed text wrapping issue
+
+### 2.1.0
+First release on Package Manager
 
 ## DynaMonito for Dynamo 1.3.x
 (Available on this GitHub repository)
