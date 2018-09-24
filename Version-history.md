@@ -8,6 +8,7 @@
 - Added icon
 - Exposed search settings in config file
 - Fixed text wrapping issue
+- Only show template menu if templates exist
 
 ### 2.1.0
 First release on Package Manager
@@ -19,6 +20,7 @@ First release on Package Manager
 - Added icon
 - Exposed search settings in config file
 - Fixed text wrapping issue
+- Only show template menu if templates exist
 
 ### 1.3.0
 First release
