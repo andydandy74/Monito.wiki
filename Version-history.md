@@ -9,6 +9,7 @@
 - Exposed search settings in config file
 - Fixed text wrapping issue
 - Only show template menu if templates exist
+- Templates will now zoom to fit on load
 - Improved zoom behaviour
 - New tool: Unfancify (AU 2018)
 
@@ -23,6 +24,7 @@ First release on Package Manager
 - Exposed search settings in config file
 - Fixed text wrapping issue
 - Only show template menu if templates exist
+- Templates will now zoom to fit on load
 - Improved zoom behaviour
 - New tool: Unfancify (AU 2018)
 
