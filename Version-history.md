@@ -19,7 +19,7 @@ First release on Package Manager
 ## DynaMonito for Dynamo 1.3.x
 (Available on this GitHub repository)
 
-### 1.3.1 (Not yet released)
+### 1.3.1
 - Added icon
 - Exposed search settings in config file
 - Fixed text wrapping issue
