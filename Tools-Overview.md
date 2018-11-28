@@ -5,6 +5,7 @@
 - [New Workspace from Template](#new-workspace-from-template)
 - [Package Directories](#package-directories)
 - [Search in Workspace](#search-in-workspace)
+- [Unfancify](#unfancify)
 
 ## Find and Fix Ungrouped
 * Identifies all nodes and text notes that are not part of a group. 
