@@ -45,3 +45,17 @@
 * Define the search scope to get more precise results.
 
 ![](https://raw.githubusercontent.com/andydandy74/Monito/master/documentation/SearchInWorkspace.gif)
+
+## Unfancify
+(Developed for the AU2018 Computational BIM Developer Workshop)
+* A tool that strips a given graph to its bare necessities:
+** Ungroups all unwanted groups
+** Deletes all unwanted text notes
+** Deletes downstream Watch nodes
+** Disables geometry preview
+** Performs node-to-code on entire graph
+** Performs auto layout on entire graph
+** Disables preview bubbles (Dynamo 1.3.x only)
+** Allows batch-processing of graphs
+
+![](https://raw.githubusercontent.com/andydandy74/Monito/master/documentation/Unfancify.gif)
