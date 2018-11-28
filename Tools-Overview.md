@@ -48,7 +48,7 @@
 ![](https://raw.githubusercontent.com/andydandy74/Monito/master/documentation/SearchInWorkspace.gif)
 
 ## Unfancify
-(Developed for the AU2018 Computational BIM Developer Workshop)
+(Developed for the AU2018 Computational BIM Developer Workshop)<br>
 A tool that strips a given graph to its bare necessities:
 * Ungroups all unwanted groups
 * Deletes all unwanted text notes
