@@ -4,6 +4,10 @@
 ## DynaMonito for Dynamo 2.x
 (Available via Dynamo's Package manager)
 
+### 2.1.2
+(Not yet published)
+See version [1.3.2](#132)
+
 ### 2.1.1
 See version [1.3.1](#131)
 
@@ -12,6 +16,10 @@ First release on Package Manager
 
 ## DynaMonito for Dynamo 1.3.x
 (Available on [this GitHub repository](https://github.com/andydandy74/Monito/releases))
+
+### 1.3.2
+(Not yet published)
+- Cleaned up results layout for Search In Workspace and Find And Fix Ungrouped
 
 ### 1.3.1
 - Added icon
