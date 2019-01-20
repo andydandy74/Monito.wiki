@@ -19,9 +19,12 @@ First release on Package Manager
 
 ### 1.3.2
 (Not yet published)
-- Cleaned up results layout for Search In Workspace and Find And Fix Ungrouped
-- Added batch-processing support for Manage Player Inputs
-- Added batch-processing support for Find & Fix Ungrouped
+- Find And Fix Ungrouped: Cleaned up results layout
+- Find & Fix Ungrouped: Added batch-processing support
+- Manage Player Inputs: Added batch-processing support
+- Search In Workspace: Cleaned up results layout
+- Search in Workspace: Can now search in Code Blocks
+- Search in Workspace: Can now search in String Input values
 
 ### 1.3.1
 - Added icon
