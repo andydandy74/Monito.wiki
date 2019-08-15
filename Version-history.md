@@ -4,7 +4,7 @@
 ## DynaMonito for Dynamo 2.x
 (Available via Dynamo's Package manager)
 
-### 2.1.2
+### 2.3.0
 (Not yet published)
 See version [1.3.2](#132)
 
