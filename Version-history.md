@@ -6,7 +6,12 @@
 
 ### 2.3.0
 (Not yet published)
-See version [1.3.2](#132)
+- Find And Fix Ungrouped: Cleaned up results layout
+- Find & Fix Ungrouped: Added batch-processing support
+- Manage Player Inputs: Added batch-processing support
+- Search In Workspace: Cleaned up results layout
+- Search in Workspace: Can now search in Code Blocks
+- Search in Workspace: Can now search in String Input values
 
 ### 2.1.1
 See version [1.3.1](#131)
@@ -16,15 +21,6 @@ First release on Package Manager
 
 ## DynaMonito for Dynamo 1.3.x
 (Available on [this GitHub repository](https://github.com/andydandy74/Monito/releases))
-
-### 1.3.2
-(Not yet published)
-- Find And Fix Ungrouped: Cleaned up results layout
-- Find & Fix Ungrouped: Added batch-processing support
-- Manage Player Inputs: Added batch-processing support
-- Search In Workspace: Cleaned up results layout
-- Search in Workspace: Can now search in Code Blocks
-- Search in Workspace: Can now search in String Input values
 
 ### 1.3.1
 - Added icon
